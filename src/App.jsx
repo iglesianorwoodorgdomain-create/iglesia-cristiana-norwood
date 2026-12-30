@@ -2,17 +2,19 @@
 import "./App.css";
 
 function App() {
+  const base = import.meta.env.BASE_URL;
+
   return (
     <main className="landing-page">
 
       <picture className="announcement">
         <source
           media="(max-width: 600px)"
-          srcSet="/images/poster_new_location.jpg"
+          srcSet={`${base}images/poster_new_location.jpg`}
         />
 
         <img
-          src="/images/poster_header.jpg"
+          src={`${base}images/poster_header.jpg`}
           alt="Iglesia Cristiana de Norwood - Nueva ubicación 2027"
         />
       </picture>
